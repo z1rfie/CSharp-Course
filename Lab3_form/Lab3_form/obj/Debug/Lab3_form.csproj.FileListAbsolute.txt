@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\Lab3_form\Lab3_form\obj\Debug\Lab3_form.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Lab3_form\Lab3_form\obj\Debug\Lab3_form.Form1.resources
+C:\Users\user\source\repos\Lab3_form\Lab3_form\obj\Debug\Lab3_form.Properties.Resources.resources
+C:\Users\user\source\repos\Lab3_form\Lab3_form\obj\Debug\Lab3_form.csproj.GenerateResource.cache
+C:\Users\user\source\repos\Lab3_form\Lab3_form\obj\Debug\Lab3_form.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Lab3_form\Lab3_form\bin\Debug\Lab3_form.exe.config
+C:\Users\user\source\repos\Lab3_form\Lab3_form\bin\Debug\Lab3_form.exe
+C:\Users\user\source\repos\Lab3_form\Lab3_form\bin\Debug\Lab3_form.pdb
+C:\Users\user\source\repos\Lab3_form\Lab3_form\obj\Debug\Lab3_form.exe
+C:\Users\user\source\repos\Lab3_form\Lab3_form\obj\Debug\Lab3_form.pdb

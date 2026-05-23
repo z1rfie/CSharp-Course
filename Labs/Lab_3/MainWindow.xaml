@@ -1,0 +1,22 @@
+﻿<Window x:Class="Lab_3_25.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Игра" Height="450" Width="800">
+    <Grid Name="grid">
+        <StackPanel Orientation="Vertical" 
+                   HorizontalAlignment="Left"
+                   VerticalAlignment="Top"
+                   Margin="10">
+            <TextBlock x:Name="statusText" 
+                      Text="Полосок: 0/20"
+                      FontSize="16"
+                      FontWeight="Bold"/>
+            <TextBlock x:Name="timeText"
+                      Text="Время: 60с"
+                      FontSize="16"/>
+            <TextBlock x:Name="scoreText"
+                      Text="Счет: 0"
+                      FontSize="16"/>
+        </StackPanel>
+    </Grid>
+</Window>
